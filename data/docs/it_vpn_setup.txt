@@ -1,0 +1,7 @@
+# Corporate VPN and Wi-Fi Setup Guide
+
+## VPN Access
+Install WireGuard Enterprise via Self-Service Portal and authenticate using Okta SSO. VPN is required to access staging dashboards and internal Jira.
+
+## Office Wi-Fi
+Connect company laptops to `Acme-Corp-5G` using 802.1X certificate auth. Personal phones must use `Acme-Guest`.

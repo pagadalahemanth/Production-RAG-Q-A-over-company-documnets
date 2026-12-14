@@ -1,0 +1,7 @@
+# On-Call Rotation and Incident SLA Policy
+
+## Response SLAs
+P0 (Complete Outage): 15-minute acknowledgment SLA, 4-hour resolution target. P1 (Major Degradation): 30-minute acknowledgment SLA. P2 (Minor Bug): next business day.
+
+## On-Call Compensation
+Engineers on primary weekly on-call rotation receive a $600 weekly stipend plus 1 compensatory day off after any P0 overnight page.

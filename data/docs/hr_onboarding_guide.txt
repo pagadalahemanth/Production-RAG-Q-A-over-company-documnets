@@ -1,0 +1,7 @@
+# New Hire and Intern Onboarding Guide
+
+## First Week Checklist
+All new hires and interns must complete Security Awareness Training within 5 business days of joining and configure Okta MFA on day one.
+
+## Equipment Stipend
+Full-time remote employees receive a one-time $1,000 home office stipend. Interns receive a company-loaned laptop and a $200 accessory allowance.

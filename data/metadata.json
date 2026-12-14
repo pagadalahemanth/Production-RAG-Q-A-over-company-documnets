@@ -1,0 +1,446 @@
+{
+  "hr_travel_policy.md": {
+    "doc_id": "hr_travel_policy",
+    "title": "Travel and Expense Policy",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-15"
+  },
+  "hr_pto_policy.docx": {
+    "doc_id": "hr_pto_policy",
+    "title": "Paid Time Off and Leave Policy",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-10"
+  },
+  "hr_onboarding_guide.txt": {
+    "doc_id": "hr_onboarding_guide",
+    "title": "New Hire and Intern Onboarding Guide",
+    "department": "HR",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-01"
+  },
+  "hr_remote_work.pdf": {
+    "doc_id": "hr_remote_work",
+    "title": "Hybrid and Remote Work Policy",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-20"
+  },
+  "hr_performance_reviews.md": {
+    "doc_id": "hr_performance_reviews",
+    "title": "Performance Review and Promotion Guidelines",
+    "department": "HR",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-05"
+  },
+  "hr_exec_compensation.pdf": {
+    "doc_id": "hr_exec_compensation",
+    "title": "Executive Compensation and Bonus Bands 2026",
+    "department": "HR",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "hr",
+      "exec"
+    ],
+    "last_updated": "2026-02-10"
+  },
+  "hr_layoff_contingency.docx": {
+    "doc_id": "hr_layoff_contingency",
+    "title": "Workforce Restructuring Contingency Plan",
+    "department": "HR",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "hr",
+      "exec"
+    ],
+    "last_updated": "2026-02-12"
+  },
+  "fin_procurement_policy.md": {
+    "doc_id": "fin_procurement_policy",
+    "title": "Vendor Procurement and Purchase Order Policy",
+    "department": "Finance",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-18"
+  },
+  "fin_reimbursement_faq.txt": {
+    "doc_id": "fin_reimbursement_faq",
+    "title": "Expense Reimbursement FAQ",
+    "department": "Finance",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-22"
+  },
+  "fin_q3_revenue_report.pdf": {
+    "doc_id": "fin_q3_revenue_report",
+    "title": "Q3 2026 Financial Results and Revenue Report",
+    "department": "Finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-10-15"
+  },
+  "fin_q4_forecast.docx": {
+    "doc_id": "fin_q4_forecast",
+    "title": "Q4 2026 Internal Revenue Forecast",
+    "department": "Finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-10-20"
+  },
+  "fin_budget_2026.md": {
+    "doc_id": "fin_budget_2026",
+    "title": "FY2026 Department Operating Budgets",
+    "department": "Finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-01-05"
+  },
+  "fin_audit_findings.pdf": {
+    "doc_id": "fin_audit_findings",
+    "title": "SOC2 and Financial Audit Findings 2026",
+    "department": "Finance",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "finance",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-09-10"
+  },
+  "fin_pricing_margins.md": {
+    "doc_id": "fin_pricing_margins",
+    "title": "Enterprise Pricing Discount Floor and Margins",
+    "department": "Finance",
+    "sensitivity": "confidential",
+    "allowed_roles": [
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-03-01"
+  },
+  "eng_coding_standards.md": {
+    "doc_id": "eng_coding_standards",
+    "title": "Engineering Coding and PR Standards",
+    "department": "Engineering",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-25"
+  },
+  "eng_deployment_runbook.docx": {
+    "doc_id": "eng_deployment_runbook",
+    "title": "Production Deployment and Rollback Runbook",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineering",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-14"
+  },
+  "eng_error_codes.md": {
+    "doc_id": "eng_error_codes",
+    "title": "Platform Error Codes and Troubleshooting Guide",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-03-10"
+  },
+  "eng_oncall_sla.txt": {
+    "doc_id": "eng_oncall_sla",
+    "title": "On-Call Rotation and Incident SLA Policy",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineering",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-18"
+  },
+  "eng_architecture_2026.pdf": {
+    "doc_id": "eng_architecture_2026",
+    "title": "Acme Cloud Architecture Overview",
+    "department": "Engineering",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "engineering",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-03-05"
+  },
+  "eng_security_postmortem_q2.md": {
+    "doc_id": "eng_security_postmortem_q2",
+    "title": "Confidential Security Incident Postmortem INC-2026-08",
+    "department": "Engineering",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "engineering",
+      "it",
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-06-22"
+  },
+  "leg_data_privacy.md": {
+    "doc_id": "leg_data_privacy",
+    "title": "Customer Data Privacy and GDPR Policy",
+    "department": "Legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-30"
+  },
+  "leg_code_of_conduct.docx": {
+    "doc_id": "leg_code_of_conduct",
+    "title": "Employee Code of Conduct and Ethics",
+    "department": "Legal",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-08"
+  },
+  "leg_nda_guidelines.txt": {
+    "doc_id": "leg_nda_guidelines",
+    "title": "Mutual NDA Signing Guidelines",
+    "department": "Legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-20"
+  },
+  "leg_ip_policy.pdf": {
+    "doc_id": "leg_ip_policy",
+    "title": "Intellectual Property and Open Source Policy",
+    "department": "Legal",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-25"
+  },
+  "leg_litigation_settlement.pdf": {
+    "doc_id": "leg_litigation_settlement",
+    "title": "Confidential Patent Litigation Settlement Summary",
+    "department": "Legal",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "legal",
+      "exec"
+    ],
+    "last_updated": "2026-08-01"
+  },
+  "leg_ma_acquisition_memo.md": {
+    "doc_id": "leg_ma_acquisition_memo",
+    "title": "Project Falcon M&A Acquisition Memo",
+    "department": "Legal",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "legal",
+      "finance",
+      "exec"
+    ],
+    "last_updated": "2026-10-05"
+  },
+  "it_password_mfa.md": {
+    "doc_id": "it_password_mfa",
+    "title": "Password, SSO, and MFA Security Policy",
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-12"
+  },
+  "it_vpn_setup.txt": {
+    "doc_id": "it_vpn_setup",
+    "title": "Corporate VPN and Wi-Fi Setup Guide",
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-01-28"
+  },
+  "it_helpdesk_sla.docx": {
+    "doc_id": "it_helpdesk_sla",
+    "title": "IT Helpdesk Support and Hardware Replacement",
+    "department": "IT",
+    "sensitivity": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-02-02"
+  },
+  "it_software_whitelist.md": {
+    "doc_id": "it_software_whitelist",
+    "title": "Approved SaaS and AI Tools Whitelist",
+    "department": "IT",
+    "sensitivity": "internal",
+    "allowed_roles": [
+      "employee",
+      "hr",
+      "finance",
+      "engineering",
+      "legal",
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-03-12"
+  },
+  "it_vault_breakglass.pdf": {
+    "doc_id": "it_vault_breakglass",
+    "title": "Production Root Vault Break-Glass Procedure",
+    "department": "IT",
+    "sensitivity": "restricted",
+    "allowed_roles": [
+      "it",
+      "exec"
+    ],
+    "last_updated": "2026-04-01"
+  }
+}

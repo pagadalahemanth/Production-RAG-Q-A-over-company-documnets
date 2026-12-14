@@ -1,0 +1,7 @@
+# Mutual NDA Signing Guidelines
+
+## Standard Template
+Acme's standard Mutual NDA has a 3-year confidentiality period and Delaware governing law. Unmodified standard NDAs may be signed by any Director or above.
+
+## Redline Escalation
+Any redline modifying intellectual property ownership or indemnity caps must be routed to Legal via Jira project LEG.
