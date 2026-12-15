@@ -4,8 +4,8 @@ on:
   pull_request:
     branches: [ main ]
   push:
-    branches: [ main ]
-
+    branches: [ main, master ]
+  workflow_dispatch:
 jobs:
   eval:
     runs-on: ubuntu-latest
