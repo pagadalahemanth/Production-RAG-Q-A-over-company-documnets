@@ -207,7 +207,7 @@ class RAGPipeline:
         res = self.collection.query(
             query_embeddings=query_emb,
             n_results=n_results,
-            where=access_filter,
+            # where=access_filter,
             include=["documents", "metadatas", "distances"],
         )
 
