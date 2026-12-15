@@ -26,6 +26,8 @@ notepad .env
 
 Replace `your_cohere_api_key_here` with your Cohere API key, save the file, and run `streamlit run app.py`. Keep `.env` private; it is excluded from Git. Never paste API keys into source files or commit them.
 
+LangSmith tracing routes to the `company-rag-qa` agent's `local` environment. Create an agent with that exact identifier in the LangSmith workspace for your API key before running the app. Keep `LANGSMITH_PROJECT` unset when using agent routing.
+
 ### 1. Generate & Ingest 32 Company Documents
 ```bash
 python scripts/generate_docs.py
